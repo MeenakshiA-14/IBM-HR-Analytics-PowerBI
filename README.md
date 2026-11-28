@@ -56,3 +56,17 @@ The objective is to transform employee data into meaningful visualizations that 
 To explore employee attrition patterns, understand workforce trends, and develop an interactive dashboard that presents meaningful HR insights through data visualization.
 
 
+---
+
+## 📸 Dashboard Preview
+
+### 1. Home Page
+![Home Page](Screenshot%202026-11-28%20184004.png)
+
+### 2. Executive Overview
+![Executive Overview](Screenshot%202026-11-28%20184050.png)
+
+### 3. Retention Insights
+![Retention Insights](Screen
+shot%202026-11-28%20184119.png)
+
